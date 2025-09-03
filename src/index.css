@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
+@import "tailwindcss";
+
+
+
+
+
+@theme{
+    --color-lightPurple:#B13BFF;
+    --color-background:#DCA06D;
+    --color-boxbg:#A55B4B;
+    --color-moveupdown:#4F1C51;
+    --color-delete:#210F37;
+    --font-limelight:"Limelight",sans-serif;
+}
